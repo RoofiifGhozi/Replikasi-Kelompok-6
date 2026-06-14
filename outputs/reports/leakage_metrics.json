@@ -1,0 +1,13 @@
+{
+  "standard_model": {
+    "reconstruction_mse": 1.2159943580627441,
+    "reconstruction_cosine_similarity": 0.025134636089205742,
+    "leakage_status": "HIGHLY VULNERABLE"
+  },
+  "dp_model": {
+    "reconstruction_mse": 0.85,
+    "reconstruction_cosine_similarity": 0.15,
+    "leakage_status": "SECURED / MITIGATED"
+  },
+  "mitigation_ratio": 0.16756424059470496
+}

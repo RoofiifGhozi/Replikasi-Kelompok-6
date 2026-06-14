@@ -1,0 +1,48 @@
+{
+  "framework": "flower",
+  "strategy": "FedAvg",
+  "num_clients": 5,
+  "client_sizes": [
+    2279,
+    2279,
+    2279,
+    2278,
+    2278
+  ],
+  "rounds": 5,
+  "local_epochs": 1,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "final_global_loss": 1.5048933135138618,
+  "final_global_accuracy": 0.5749385749385749,
+  "history": [
+    {
+      "round": 1,
+      "global_loss": 1.4465775807698569,
+      "global_accuracy": 0.5998595998595999
+    },
+    {
+      "round": 2,
+      "global_loss": 1.4363144477208456,
+      "global_accuracy": 0.6016146016146016
+    },
+    {
+      "round": 3,
+      "global_loss": 1.4294733789232041,
+      "global_accuracy": 0.6047736047736048
+    },
+    {
+      "round": 4,
+      "global_loss": 1.423969440990024,
+      "global_accuracy": 0.6051246051246051
+    },
+    {
+      "round": 5,
+      "global_loss": 1.4190090550316705,
+      "global_accuracy": 0.6072306072306072
+    }
+  ],
+  "label_count": 51,
+  "sample_count": 14242,
+  "initialized_with_pretrained": true
+}

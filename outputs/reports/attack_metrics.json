@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "attack_accuracy": 0.8663287086446104,
+    "attack_precision": 0.8663287086446104,
+    "attack_recall": 1.0,
+    "attack_auc": 0.5364017883543046
+  },
+  "dp": {
+    "attack_accuracy": 0.7999063889538965,
+    "attack_precision": 0.7999063889538965,
+    "attack_recall": 1.0,
+    "attack_auc": 0.5009553824096031
+  },
+  "fl": {
+    "attack_accuracy": 0.7999063889538965,
+    "attack_precision": 0.7999063889538965,
+    "attack_recall": 1.0,
+    "attack_auc": 0.498426801350949
+  },
+  "fl_dp": {
+    "attack_accuracy": 0.7999063889538965,
+    "attack_precision": 0.7999063889538965,
+    "attack_recall": 1.0,
+    "attack_auc": 0.48962578574386034
+  }
+}
